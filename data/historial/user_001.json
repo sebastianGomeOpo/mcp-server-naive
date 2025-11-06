@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-11-05T21:20:50.586401",
+    "user_id": "user_001",
+    "ejercicio": "Sentadilla",
+    "series": 5,
+    "repeticiones": 5,
+    "peso_kg": 100.0
+  },
+  {
+    "timestamp": "2025-11-05T22:19:04.816638",
+    "user_id": "user_001",
+    "ejercicio": "sentadilla",
+    "series": 5,
+    "repeticiones": 5,
+    "peso_kg": 10.0
+  }
+]

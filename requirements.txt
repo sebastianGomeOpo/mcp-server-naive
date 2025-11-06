@@ -1,0 +1,6 @@
+# MCP Training Server - Dependencias
+# Solo requiere Pydantic para validación de datos
+# NO requiere LangChain ni APIs de LLM
+
+pydantic>=2.0
+python-dotenv>=1.0.0

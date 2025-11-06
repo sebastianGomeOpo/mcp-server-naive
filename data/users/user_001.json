@@ -1,0 +1,18 @@
+{
+  "user_id": "user_001",
+  "name": "Alex",
+  "level": "intermedio",
+  "workout_count": 42,
+  "objetivo": "hipertrofia",
+  "frecuencia_semanal": 4,
+  "ejercicios_favoritos": [
+    "Sentadilla",
+    "Press de Banca",
+    "Peso Muerto"
+  ],
+  "restricciones": [
+    "Dolor leve en hombro derecho"
+  ],
+  "created_at": "2024-01-15",
+  "last_login": "2025-10-28"
+}
